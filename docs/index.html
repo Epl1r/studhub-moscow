@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>StudHub Москва — Мероприятия и стажировки</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>StudHub Москва</h1>
+        <p>Стажировки, практики и мероприятия для студентов</p>
+      </div>
+      <span class="updated-pill" id="updatedBadge">Загрузка...</span>
+    </header>
+
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-val" id="statInternships">0</div>
+        <div class="stat-lbl">Стажировки</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statPractices">0</div>
+        <div class="stat-lbl">Практики</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statEvents">0</div>
+        <div class="stat-lbl">Мероприятия</div>
+      </div>
+    </div>
+
+    <input class="search-box" id="searchInput" type="search" placeholder="Поиск по компаниям, навыкам, хакатонам..." />
+
+    <div class="scroll-row" id="kindTabs">
+      <button class="chip active" data-kind="all">Все</button>
+      <button class="chip" data-kind="internship">Стажировки</button>
+      <button class="chip" data-kind="practice">Практики</button>
+      <button class="chip" data-kind="event">Мероприятия</button>
+      <button class="chip" data-kind="saved">Избранное</button>
+    </div>
+
+    <div class="scroll-row" id="trackTabs">
+      <button class="chip active" data-track="all">Все направления</button>
+      <button class="chip" data-track="IT и технологии">IT и технологии</button>
+      <button class="chip" data-track="Бизнес">Бизнес</button>
+      <button class="chip" data-track="Финансы">Финансы</button>
+      <button class="chip" data-track="Менеджмент">Менеджмент</button>
+    </div>
+
+    <div class="scroll-row" id="cityTabs">
+      <button class="chip active" data-city="all">Москва + Онлайн</button>
+      <button class="chip" data-city="Москва">Только Москва</button>
+      <button class="chip" data-city="Онлайн">Онлайн</button>
+    </div>
+
+    <div class="cards" id="cardsContainer">
+      <div class="empty-state">Загружаю подборку...</div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+[
+  {
+    "name": "FutureToday (Telegram)",
+    "type": "telegram",
+    "identifier": "futru",
+    "hint": "Стажировки и лидерские программы (Бизнес, IT, Финансы)",
+    "enabled": true
+  },
+  {
+    "name": "Changellenge >> (Telegram)",
+    "type": "telegram",
+    "identifier": "changellenge",
+    "hint": "Кейс-чемпионаты, стажировки, карьера",
+    "enabled": true
+  },
+  {
+    "name": "Changellenge >> Вакансии и стажировки",
+    "type": "telegram",
+    "identifier": "offervacancy",
+    "hint": "Стажировки и практики (IT, Бизнес, Менеджмент)",
+    "enabled": true
+  },
+  {
+    "name": "Хакатоны || Hackathon list",
+    "type": "telegram",
+    "identifier": "Hackathonlist",
+    "hint": "Хакатоны и IT-мероприятия Москвы и онлайн",
+    "enabled": true
+  },
+  {
+    "name": "IT-стажировки и обучение",
+    "type": "telegram",
+    "identifier": "it_interns",
+    "hint": "IT-стажировки и практики",
+    "enabled": true
+  },
+  {
+    "name": "Финунивер | Центр карьеры",
+    "type": "telegram",
+    "identifier": "FinCareer",
+    "hint": "Финансы, экономика, консалтинг, лекции и стажировки в Москве",
+    "enabled": true
+  },
+  {
+    "name": "ВРаботе | Стажировки для студентов",
+    "type": "telegram",
+    "identifier": "vrabote_me",
+    "hint": "Стажировки, практики и стартовые вакансии",
+    "enabled": true
+  },
+  {
+    "name": "Кейс-чемпионаты (Москва)",
+    "type": "telegram",
+    "identifier": "casecontest",
+    "hint": "Кейс-чемпионаты для студентов",
+    "enabled": true
+  },
+  {
+    "name": "Changellenge — Стажировки в IT",
+    "type": "website",
+    "identifier": "https://changellenge.com/vacancy/filter/stazhirovka-v-it/",
+    "hint": "IT-стажировки",
+    "enabled": true
+  },
+  {
+    "name": "Changellenge — Бизнес-стажировки (Москва)",
+    "type": "website",
+    "identifier": "https://changellenge.com/vacancy/filter/stazhirovki-v-biznese/",
+    "hint": "Бизнес, финансы, менеджмент",
+    "enabled": true
+  },
+  {
+    "name": "Changellenge — Кейс-чемпионаты",
+    "type": "website",
+    "identifier": "https://changellenge.com/championships/",
+    "hint": "Кейс-чемпионаты и хакатоны",
+    "enabled": true
+  },
+  {
+    "name": "FutureToday — Стажировки Москва",
+    "type": "website",
+    "identifier": "https://fut.ru/internship",
+    "hint": "Бизнес, финансы, маркетинг",
+    "enabled": true
+  },
+  {
+    "name": "FutureToday — IT-стажировки",
+    "type": "website",
+    "identifier": "https://it.fut.ru/internship",
+    "hint": "IT и технологии",
+    "enabled": true
+  },
+  {
+    "name": "Codenrock — Календарь хакатонов",
+    "type": "website",
+    "identifier": "https://codenrock.com/",
+    "hint": "Хакатоны и ML/IT-соревнования",
+    "enabled": true
+  },
+  {
+    "name": "Hacklist — Календарь хакатонов",
+    "type": "website",
+    "identifier": "https://hacklist.ru/",
+    "hint": "Хакатоны в Москве и онлайн",
+    "enabled": true
+  },
+  {
+    "name": "Leader-ID — Мероприятия",
+    "type": "website",
+    "identifier": "https://leader-id.ru/",
+    "hint": "Студенческие мероприятия и нетворкинг",
+    "enabled": true
+  },
+  {
+    "name": "Young&&Yandex — Стажировки",
+    "type": "website",
+    "identifier": "https://yandex.ru/yaintern/internship",
+    "hint": "IT и бизнес-стажировки Яндекса",
+    "enabled": true
+  },
+  {
+    "name": "Т-Старт — Стажировки Т-Банка",
+    "type": "website",
+    "identifier": "https://education.tbank.ru/start/",
+    "hint": "IT, аналитика и финансы",
+    "enabled": true
+  },
+  {
+    "name": "Ozon Camp — Стажировки",
+    "type": "website",
+    "identifier": "https://career.ozon.ru/internships/",
+    "hint": "Бизнес, аналитика, менеджмент и IT",
+    "enabled": true
+  },
+  {
+    "name": "VK Стажировки",
+    "type": "website",
+    "identifier": "https://internship.vk.company/internship",
+    "hint": "IT и продуктовый менеджмент",
+    "enabled": true
+  },
+  {
+    "name": "Сбер — Стажировки для студентов",
+    "type": "website",
+    "identifier": "https://student.sber.ru/internship",
+    "hint": "IT, финансы и бизнес",
+    "enabled": true
+  }
+]

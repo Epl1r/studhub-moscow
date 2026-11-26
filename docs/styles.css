@@ -1,0 +1,167 @@
+:root {
+  --bg: var(--tg-theme-bg-color, #0f1117);
+  --secondary-bg: var(--tg-theme-secondary-bg-color, #181c26);
+  --text: var(--tg-theme-text-color, #f1f5f9);
+  --hint: var(--tg-theme-hint-color, #94a3b8);
+  --accent: var(--tg-theme-button-color, #3b82f6);
+  --accent-text: var(--tg-theme-button-text-color, #ffffff);
+  --border: rgba(148, 163, 184, 0.16);
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+  padding-bottom: 48px;
+}
+
+.container { max-width: 720px; margin: 0 auto; padding: 14px 14px 24px; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.brand h1 { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+.brand p { font-size: 12px; color: var(--hint); margin-top: 2px; }
+.updated-pill {
+  font-size: 11px;
+  color: var(--hint);
+  background: var(--secondary-bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.stat-card {
+  background: var(--secondary-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.stat-val { font-size: 18px; font-weight: 700; }
+.stat-lbl { font-size: 11px; color: var(--hint); }
+
+.search-box {
+  width: 100%;
+  background: var(--secondary-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  outline: none;
+}
+.search-box:focus { border-color: var(--accent); }
+
+.scroll-row {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+  scrollbar-width: none;
+}
+.scroll-row::-webkit-scrollbar { display: none; }
+
+.chip {
+  flex: 0 0 auto;
+  background: var(--secondary-bg);
+  color: var(--hint);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.chip.active {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: transparent;
+}
+
+.cards { display: flex; flex-direction: column; gap: 11px; margin-top: 8px; }
+
+.card {
+  background: var(--secondary-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+.badge { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 999px; }
+.badge-internship { background: rgba(59, 130, 246, 0.18); color: #60a5fa; }
+.badge-practice { background: rgba(16, 185, 129, 0.18); color: #34d399; }
+.badge-event { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
+
+.fav-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: var(--hint);
+  padding: 2px 4px;
+}
+.fav-btn.saved { color: #f59e0b; }
+
+.card-title { font-size: 15px; font-weight: 700; line-height: 1.35; }
+.card-org { font-size: 12px; color: var(--hint); }
+.card-summary { font-size: 13px; color: var(--text); opacity: 0.92; }
+
+.meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.meta-pill {
+  font-size: 11px;
+  color: var(--hint);
+  background: rgba(148, 163, 184, 0.1);
+  padding: 3px 8px;
+  border-radius: 8px;
+}
+.meta-pill.deadline { color: #fca5a5; background: rgba(239, 68, 68, 0.14); }
+.meta-pill.money { color: #86efac; background: rgba(34, 197, 94, 0.14); }
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+.source-label { font-size: 11px; color: var(--hint); }
+.open-link {
+  background: var(--accent);
+  color: var(--accent-text);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 9px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 36px 16px;
+  color: var(--hint);
+  background: var(--secondary-bg);
+  border-radius: var(--radius);
+  border: 1px dashed var(--border);
+}
