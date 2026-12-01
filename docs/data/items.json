@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T21:07:39.212687+00:00",
+  "updated_at": "2026-12-01T15:38:01.152311+00:00",
   "mode": "heuristic",
   "stats": {
-    "total": 143,
-    "internship": 110,
+    "total": 153,
+    "internship": 120,
     "practice": 8,
     "event": 25,
     "sources_count": 21
@@ -32,7 +32,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.206941+00:00"
+      "created_at": "2026-12-01T15:38:01.143289+00:00"
     },
     {
       "fingerprint": "1d4e935cf18a3dbb28fe45d9",
@@ -57,7 +57,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.206552+00:00"
+      "created_at": "2026-12-01T15:38:01.142636+00:00"
     },
     {
       "fingerprint": "bd0b64811132a9575d53d1fd",
@@ -83,7 +83,7 @@
         "Бизнес",
         "Практика"
       ],
-      "created_at": "2026-11-30T21:07:39.206462+00:00"
+      "created_at": "2026-12-01T15:38:01.142484+00:00"
     },
     {
       "fingerprint": "24556d46d604a68d1ff696c8",
@@ -109,7 +109,7 @@
         "Бизнес",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.206184+00:00"
+      "created_at": "2026-12-01T15:38:01.142036+00:00"
     },
     {
       "fingerprint": "eebce4c305d714b008d81ba5",
@@ -136,7 +136,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.205420+00:00"
+      "created_at": "2026-12-01T15:38:01.140559+00:00"
     },
     {
       "fingerprint": "32f6f965e641d7e9fca2d65a",
@@ -163,7 +163,33 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209145+00:00"
+      "created_at": "2026-12-01T15:38:01.147143+00:00"
+    },
+    {
+      "fingerprint": "48f811514578be6552b0a313",
+      "title": "подборка вакансий в Procter&Gamble",
+      "summary": "подборка вакансий в Procter&Gamble графический дизайнер контента на маркетплейсах",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Менеджмент"
+      ],
+      "city": "Москва",
+      "format": "Офлайн",
+      "organization": "Changellenge >> Вакансии и стажировки",
+      "deadline": null,
+      "compensation": "155 000 руб.",
+      "source_name": "Changellenge >> Вакансии и стажировки",
+      "source_type": "telegram",
+      "source_url": "https://t.me/offervacancy/2011",
+      "relevance_score": 0.93,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.141704+00:00"
     },
     {
       "fingerprint": "2776b8365eee24c790195151",
@@ -263,7 +289,7 @@
         "IT",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.206093+00:00"
+      "created_at": "2026-12-01T15:38:01.141880+00:00"
     },
     {
       "fingerprint": "aa1740ec4808ad22a49511b3",
@@ -289,7 +315,32 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209048+00:00"
+      "created_at": "2026-12-01T15:38:01.146969+00:00"
+    },
+    {
+      "fingerprint": "859598fc7b7bcd28a4cc7b33",
+      "title": "Стажёр DS (риски) / ПАО Сбербанк",
+      "summary": "Стажёр DS (риски) / ПАО Сбербанк - Участвовать в полном цикле разработки моделей: сбор данных, разработка ML-модели, подготовка артефактов для вн…",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2261",
+      "relevance_score": 0.88,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.145548+00:00"
     },
     {
       "fingerprint": "1b1c31f7290e3972f0498990",
@@ -314,7 +365,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.208033+00:00"
+      "created_at": "2026-12-01T15:38:01.144941+00:00"
     },
     {
       "fingerprint": "3081b8b48113176c538d4ad4",
@@ -341,7 +392,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.205577+00:00"
+      "created_at": "2026-12-01T15:38:01.140843+00:00"
     },
     {
       "fingerprint": "74ff60f007379b32f365bdc4",
@@ -366,7 +417,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.205513+00:00"
+      "created_at": "2026-12-01T15:38:01.140719+00:00"
     },
     {
       "fingerprint": "b53b913032c30d3ca08a8210",
@@ -392,7 +443,7 @@
         "Финансы",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.205272+00:00"
+      "created_at": "2026-12-01T15:38:01.140330+00:00"
     },
     {
       "fingerprint": "4d32ebacd663ade95c29ab85",
@@ -419,7 +470,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.205076+00:00"
+      "created_at": "2026-12-01T15:38:01.139998+00:00"
     },
     {
       "fingerprint": "d1c4ad46b07c53287f37e225",
@@ -445,7 +496,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.204841+00:00"
+      "created_at": "2026-12-01T15:38:01.139560+00:00"
     },
     {
       "fingerprint": "ff2af4b933263ae913a71329",
@@ -472,7 +523,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.204770+00:00"
+      "created_at": "2026-12-01T15:38:01.139440+00:00"
     },
     {
       "fingerprint": "a3a4c802539b81e6f811dbbb",
@@ -498,7 +549,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.203685+00:00"
+      "created_at": "2026-12-01T15:38:01.137626+00:00"
     },
     {
       "fingerprint": "e9decb7556e8c260da98cdc6",
@@ -574,7 +625,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.203955+00:00"
+      "created_at": "2026-12-01T15:38:01.138086+00:00"
     },
     {
       "fingerprint": "16707ffe07257f9eea147c6c",
@@ -597,7 +648,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.212117+00:00"
+      "created_at": "2026-12-01T15:38:01.151517+00:00"
     },
     {
       "fingerprint": "8aef20321e0e52f8be0aa744",
@@ -620,7 +671,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209780+00:00"
+      "created_at": "2026-12-01T15:38:01.148293+00:00"
     },
     {
       "fingerprint": "5f20ecb0f996113463146cfe",
@@ -646,7 +697,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.208724+00:00"
+      "created_at": "2026-12-01T15:38:01.146411+00:00"
     },
     {
       "fingerprint": "98b51f5c9fd5c7bfd7a2bfc6",
@@ -672,7 +723,7 @@
         "Бизнес",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.206381+00:00"
+      "created_at": "2026-12-01T15:38:01.142353+00:00"
     },
     {
       "fingerprint": "c198d48409be57645d309915",
@@ -743,7 +794,7 @@
         "IT",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.212008+00:00"
+      "created_at": "2026-12-01T15:38:01.151260+00:00"
     },
     {
       "fingerprint": "13a8594fb8b03e7bf537cd20",
@@ -766,7 +817,7 @@
         "Бизнес",
         "Практика"
       ],
-      "created_at": "2026-11-30T21:07:39.210914+00:00"
+      "created_at": "2026-12-01T15:38:01.149902+00:00"
     },
     {
       "fingerprint": "eff3450b506c45e4eeb24c4b",
@@ -789,7 +840,7 @@
         "Бизнес",
         "Практика"
       ],
-      "created_at": "2026-11-30T21:07:39.210883+00:00"
+      "created_at": "2026-12-01T15:38:01.149854+00:00"
     },
     {
       "fingerprint": "1bd582acb0501bbb1cf603ca",
@@ -812,7 +863,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.210693+00:00"
+      "created_at": "2026-12-01T15:38:01.149792+00:00"
     },
     {
       "fingerprint": "9f2fac1d50155ef176d7e2c0",
@@ -835,7 +886,246 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.210647+00:00"
+      "created_at": "2026-12-01T15:38:01.149706+00:00"
+    },
+    {
+      "fingerprint": "6617af75a7c2539fa8e9b74d",
+      "title": "Стажер инженер ручного тестирования",
+      "summary": "Стажер инженер ручного тестирования Просмотрено Москва Частичная занятость До 1 года Офис Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Москва",
+      "format": "Офлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Стажировки в IT",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/intern-manual-qa-sber-moscow-/",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149497+00:00"
+    },
+    {
+      "fingerprint": "670e40d49759a7f4e711d23c",
+      "title": "Москва Частичная занятость Нет опыта Гибрид Стажировка",
+      "summary": "Москва Частичная занятость Нет опыта Гибрид Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Стажировки в IT",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/filter/stazhirovki-v-moskve/",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149443+00:00"
+    },
+    {
+      "fingerprint": "4a4bc6d3546beafedb85d886",
+      "title": "Стажер Data Scientist RecSys в Авито",
+      "summary": "Стажер Data Scientist RecSys в Авито Просмотрено Москва Частичная занятость Нет опыта Гибрид Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Стажировки в IT",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/data-scientist-recsys-intern-avito-moscow-/",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149396+00:00"
+    },
+    {
+      "fingerprint": "2b36dfccb851159968301b40",
+      "title": "Посадка на рейс «Бакалавриат ЦУ — 2026» открыта",
+      "summary": "Посадка на рейс «Бакалавриат ЦУ — 2026» открыта Приемная кампания стартовала, а это значит, что Центральный университет начинает принимать документы. Самый простой и быстрый способ подачи — через Госуслуги.",
+      "kind": "event",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Кейс-чемпионаты (Москва)",
+      "deadline": "до 1 августа",
+      "compensation": null,
+      "source_name": "Кейс-чемпионаты (Москва)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/casecontest/343",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.149138+00:00"
+    },
+    {
+      "fingerprint": "c98506ca1b7dec90a5fc63d2",
+      "title": "⭐",
+      "summary": "Доступный банк: программа для студентов с инвалидностью Студенты Финансового университета очной формы с инвалидностью приглашаются в программу развития профессиональных компетенций Банка России. Участники получат опыт работы в Банке России и разовьют профессио",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Финунивер",
+      "deadline": "до 13 января",
+      "compensation": null,
+      "source_name": "Финунивер | Центр карьеры",
+      "source_type": "telegram",
+      "source_url": "https://t.me/FinCareer/4347",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.147447+00:00"
+    },
+    {
+      "fingerprint": "a83ae963a0d0aab327fca158",
+      "title": "💻",
+      "summary": "Олимпиада по программированию Big wAIve от Positive Technologies 21 ноября с 10:00 до 17:00 (мск) приглашаются студенты на открытое неклассическое соревнование!",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "Финунивер",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Финунивер | Центр карьеры",
+      "source_type": "telegram",
+      "source_url": "https://t.me/FinCareer/4339",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.146619+00:00"
+    },
+    {
+      "fingerprint": "c355506254387203e5772ff5",
+      "title": "Сможешь отстоять свою позицию, если твой оппонент — ИИ? Попробуй на Дебатах ВТБ!",
+      "summary": "Сможешь отстоять свою позицию, если твой оппонент — ИИ? Попробуй на Дебатах ВТБ! Тебе предстоит защищать выпавший тезис перед искусственным интеллектом, отвечать на каверзные вопросы и аргументировать свою позицию — без готовых подсказок от нейросети.",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Хакатоны",
+      "deadline": "до 26 ноября",
+      "compensation": null,
+      "source_name": "Хакатоны || Hackathon list",
+      "source_type": "telegram",
+      "source_url": "https://t.me/Hackathonlist/956",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.143539+00:00"
+    },
+    {
+      "fingerprint": "1f7beaf0136c9d31cec417fe",
+      "title": "Ой, зима уже близко — осталось всего три дня! Самое время выбрать адвент-календарь и классную работу",
+      "summary": "Ой, зима уже близко — осталось всего три дня! Самое время выбрать адвент-календарь и классную работу На стажировке",
+      "kind": "internship",
+      "tracks": [
+        "Финансы"
+      ],
+      "city": "Москва",
+      "format": "Офлайн",
+      "organization": "FutureToday (Telegram)",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday (Telegram)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/futru/2374",
+      "relevance_score": 0.8,
+      "tags": [
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.138902+00:00"
+    },
+    {
+      "fingerprint": "8944e8468c4d0e62a513339c",
+      "title": "Хватит",
+      "summary": "играть в GTA. Пора поднять свой карьерный левел",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Москва",
+      "format": "Офлайн",
+      "organization": "FutureToday (Telegram)",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday (Telegram)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/futru/2372",
+      "relevance_score": 0.8,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.138540+00:00"
+    },
+    {
+      "fingerprint": "f9b3d2d7e279928c78399e46",
+      "title": "Собрали для тебя ивенты, на которых уважают пчелок",
+      "summary": "Собрали для тебя ивенты, на которых уважают пчелок Вебинары от ДРТ",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday (Telegram)",
+      "deadline": "до 22 ноября",
+      "compensation": null,
+      "source_name": "FutureToday (Telegram)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/futru/2366",
+      "relevance_score": 0.8,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.137899+00:00"
     },
     {
       "fingerprint": "5b67a06426d4c11189d5e11b",
@@ -930,151 +1220,6 @@
       "created_at": "2026-11-30T21:07:39.210474+00:00"
     },
     {
-      "fingerprint": "2b36dfccb851159968301b40",
-      "title": "Посадка на рейс «Бакалавриат ЦУ — 2026» открыта",
-      "summary": "Посадка на рейс «Бакалавриат ЦУ — 2026» открыта Приемная кампания стартовала, а это значит, что Центральный университет начинает принимать документы. Самый простой и быстрый способ подачи — через Госуслуги.",
-      "kind": "event",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Кейс-чемпионаты (Москва)",
-      "deadline": "до 1 августа",
-      "compensation": null,
-      "source_name": "Кейс-чемпионаты (Москва)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/casecontest/343",
-      "relevance_score": 0.8,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.210290+00:00"
-    },
-    {
-      "fingerprint": "a83ae963a0d0aab327fca158",
-      "title": "💻",
-      "summary": "Олимпиада по программированию Big wAIve от Positive Technologies 21 ноября с 10:00 до 17:00 (мск) приглашаются студенты на открытое неклассическое соревнование!",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Гибрид (Москва)",
-      "format": "Гибрид",
-      "organization": "Финунивер",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Финунивер | Центр карьеры",
-      "source_type": "telegram",
-      "source_url": "https://t.me/FinCareer/4339",
-      "relevance_score": 0.8,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.208844+00:00"
-    },
-    {
-      "fingerprint": "c355506254387203e5772ff5",
-      "title": "Сможешь отстоять свою позицию, если твой оппонент — ИИ? Попробуй на Дебатах ВТБ!",
-      "summary": "Сможешь отстоять свою позицию, если твой оппонент — ИИ? Попробуй на Дебатах ВТБ! Тебе предстоит защищать выпавший тезис перед искусственным интеллектом, отвечать на каверзные вопросы и аргументировать свою позицию — без готовых подсказок от нейросети.",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Хакатоны",
-      "deadline": "до 26 ноября",
-      "compensation": null,
-      "source_name": "Хакатоны || Hackathon list",
-      "source_type": "telegram",
-      "source_url": "https://t.me/Hackathonlist/956",
-      "relevance_score": 0.8,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207108+00:00"
-    },
-    {
-      "fingerprint": "1f7beaf0136c9d31cec417fe",
-      "title": "Ой, зима уже близко — осталось всего три дня! Самое время выбрать адвент-календарь и классную работу",
-      "summary": "Ой, зима уже близко — осталось всего три дня! Самое время выбрать адвент-календарь и классную работу На стажировке",
-      "kind": "internship",
-      "tracks": [
-        "Финансы"
-      ],
-      "city": "Москва",
-      "format": "Офлайн",
-      "organization": "FutureToday (Telegram)",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday (Telegram)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/futru/2374",
-      "relevance_score": 0.8,
-      "tags": [
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.204441+00:00"
-    },
-    {
-      "fingerprint": "8944e8468c4d0e62a513339c",
-      "title": "Хватит",
-      "summary": "играть в GTA. Пора поднять свой карьерный левел",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Москва",
-      "format": "Офлайн",
-      "organization": "FutureToday (Telegram)",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday (Telegram)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/futru/2372",
-      "relevance_score": 0.8,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.204232+00:00"
-    },
-    {
-      "fingerprint": "f9b3d2d7e279928c78399e46",
-      "title": "Собрали для тебя ивенты, на которых уважают пчелок",
-      "summary": "Собрали для тебя ивенты, на которых уважают пчелок Вебинары от ДРТ",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday (Telegram)",
-      "deadline": "до 22 ноября",
-      "compensation": null,
-      "source_name": "FutureToday (Telegram)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/futru/2366",
-      "relevance_score": 0.8,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.203846+00:00"
-    },
-    {
       "fingerprint": "cdb2b507bf88b683707a9269",
       "title": "Стажер управленческого консультирования",
       "summary": "Стажер управленческого консультирования Просмотрено Москва Полный день Нет опыта Гибрид Стажировка",
@@ -1144,29 +1289,6 @@
       "created_at": "2026-11-30T07:43:09.674976+00:00"
     },
     {
-      "fingerprint": "6617af75a7c2539fa8e9b74d",
-      "title": "Стажер инженер ручного тестирования",
-      "summary": "Стажер инженер ручного тестирования Просмотрено Москва Частичная занятость До 1 года Офис Стажировка",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Москва",
-      "format": "Офлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge — Стажировки в IT",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/intern-manual-qa-sber-moscow-/",
-      "relevance_score": 0.8,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-29T22:37:42.653938+00:00"
-    },
-    {
       "fingerprint": "61c9c282fa28d5be4f3103ac",
       "title": "Хакатон ЮKassa по MCP: агентные решения для бизнеса",
       "summary": "Онлайн Хакатон ЮKassa по MCP: агентные решения для бизнеса 5 декабря 2026 г. 2 000 000 ₽ MCP ИИ-агенты Призовой фонд",
@@ -1189,7 +1311,7 @@
         "Бизнес",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.211972+00:00"
+      "created_at": "2026-12-01T15:38:01.151204+00:00"
     },
     {
       "fingerprint": "d8b104e967ddcdd3a387c071",
@@ -1215,7 +1337,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209632+00:00"
+      "created_at": "2026-12-01T15:38:01.148053+00:00"
     },
     {
       "fingerprint": "ab0cdae0418a16d9cb68d980",
@@ -1240,7 +1362,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209543+00:00"
+      "created_at": "2026-12-01T15:38:01.147925+00:00"
     },
     {
       "fingerprint": "1f1eb16e2a5b0d827b1b2482",
@@ -1265,7 +1387,7 @@
         "Менеджмент",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209486+00:00"
+      "created_at": "2026-12-01T15:38:01.147843+00:00"
     },
     {
       "fingerprint": "363ae651341fe8961c5df763",
@@ -1290,7 +1412,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209351+00:00"
+      "created_at": "2026-12-01T15:38:01.147620+00:00"
     },
     {
       "fingerprint": "10722b6ae205132a948591db",
@@ -1315,7 +1437,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.209282+00:00"
+      "created_at": "2026-12-01T15:38:01.147540+00:00"
     },
     {
       "fingerprint": "da4c2f3c4ad617200b363cfb",
@@ -1340,7 +1462,34 @@
         "Бизнес",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.206250+00:00"
+      "created_at": "2026-12-01T15:38:01.142145+00:00"
+    },
+    {
+      "fingerprint": "0a3c2fdda237771adf49de69",
+      "title": "лидерская программа в ОЭЗ «Алабуга»",
+      "summary": "лидерская программа в ОЭЗ «Алабуга» что тебя ждет:",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge >> Вакансии и стажировки",
+      "deadline": null,
+      "compensation": "от 110 925 ₽",
+      "source_name": "Changellenge >> Вакансии и стажировки",
+      "source_type": "telegram",
+      "source_url": "https://t.me/offervacancy/1999",
+      "relevance_score": 0.78,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.140103+00:00"
     },
     {
       "fingerprint": "f5c3e1c92d6ddbb76a878c9d",
@@ -1369,33 +1518,6 @@
       "created_at": "2026-11-30T21:07:39.205974+00:00"
     },
     {
-      "fingerprint": "0a3c2fdda237771adf49de69",
-      "title": "лидерская программа в ОЭЗ «Алабуга»",
-      "summary": "лидерская программа в ОЭЗ «Алабуга» что тебя ждет:",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge >> Вакансии и стажировки",
-      "deadline": null,
-      "compensation": "от 110 925 ₽",
-      "source_name": "Changellenge >> Вакансии и стажировки",
-      "source_type": "telegram",
-      "source_url": "https://t.me/offervacancy/1999",
-      "relevance_score": 0.78,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.205139+00:00"
-    },
-    {
       "fingerprint": "27360a12d0159bb337ccc990",
       "title": "Уже успел урвать новое сливочное",
       "summary": "Уже успел урвать новое сливочное ну то самое, из Гарри Поттера",
@@ -1416,7 +1538,7 @@
         "IT",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.204530+00:00"
+      "created_at": "2026-12-01T15:38:01.139049+00:00"
     },
     {
       "fingerprint": "11bafbec72e30ea26ce4d8d9",
@@ -1441,7 +1563,32 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.212407+00:00"
+      "created_at": "2026-12-01T15:38:01.151953+00:00"
+    },
+    {
+      "fingerprint": "d23119433df7f25266f44b7a",
+      "title": "Лидерская программа Гибкий график Приходи за карьерой – оставайся по любви Присоединяйся к программе",
+      "summary": "Лидерская программа Гибкий график Приходи за карьерой – оставайся по любви Присоединяйся к программе ускоренного карьерного роста и стань менеджером предприятия за 4 месяца в ведущей компании! Приём заявок до: 31 декабря",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — Стажировки Москва",
+      "source_type": "website",
+      "source_url": "https://fut.ru/internship/vkusno-i-tochka/managers-i-tochka?utm_source=fut&utm_medium=catalog",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Менеджмент",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150736+00:00"
     },
     {
       "fingerprint": "3fa098bc7d5e91cb0f746deb",
@@ -1466,7 +1613,723 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.211299+00:00"
+      "created_at": "2026-12-01T15:38:01.150352+00:00"
+    },
+    {
+      "fingerprint": "4ce1c816affef6ed3538d163",
+      "title": "Хакатон Hack&Change 2026",
+      "summary": "Changellenge >> Хакатон Hack&Change 2026 Пора заявить о себе топ-компаниям. Реши реальный бизнес-кейс и прокачай портфолио для входа в IT Уже идет Участвовать",
+      "kind": "event",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Кейс-чемпионаты",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/championships/khakaton-hack-change-2026/?src=chemp",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.150193+00:00"
+    },
+    {
+      "fingerprint": "b7d8738c335f844c32d064f2",
+      "title": "Стажировки для студентов в IT",
+      "summary": "Стажировки для студентов в IT Найдите работу, стажировку или вакансии в IT для программистов без опыта. Получите быстрый оффер вместе с Changellenge >> — вашим карьерный гидом.",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Стажировки в IT",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/filter/stazhirovka-v-it/",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149342+00:00"
+    },
+    {
+      "fingerprint": "4dec5933aa3f7f338e18a886",
+      "title": "Стажировки для студентов в IT",
+      "summary": "Стажировки для студентов в IT Найдите работу, стажировку или вакансии в IT для программистов без опыта. Получите быстрый оффер вместе с Changellenge >> — вашим карьерный гидом.",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Стажировки в IT",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149283+00:00"
+    },
+    {
+      "fingerprint": "ac93d3aa4c6d0587c7b3fd63",
+      "title": "Подача документов в вузы начнется уже совсем скоро",
+      "summary": "Подача документов в вузы начнется уже совсем скоро , поэтому напоминаем вам, что поступить в Центральный университет можно с грантом до 100%. Если вы участвовали в финале кейс-чемпионата, не забудьте",
+      "kind": "event",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Кейс-чемпионаты (Москва)",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Кейс-чемпионаты (Москва)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/casecontest/337",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.148854+00:00"
+    },
+    {
+      "fingerprint": "dbd2186b2d62501fd35d7a85",
+      "title": "#офисы@amirsarakov",
+      "summary": "#офисы@amirsarakov В гостях у наших партнеров из РБК. Регулярно взаимодействуем по линии PR и рынке труда. Оказывается, у коллег есть отдельная программа стажировок",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "ВРаботе",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "ВРаботе | Стажировки для студентов",
+      "source_type": "telegram",
+      "source_url": "https://t.me/vrabote_me/4639",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.148214+00:00"
+    },
+    {
+      "fingerprint": "886efc060da945235a8a1d5a",
+      "title": "Наш еженедельный дайджест стажировок!",
+      "summary": "Наш еженедельный дайджест стажировок! Стажер PR-отдела",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Финунивер",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Финунивер | Центр карьеры",
+      "source_type": "telegram",
+      "source_url": "https://t.me/FinCareer/4345",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.147234+00:00"
+    },
+    {
+      "fingerprint": "f1d2f5c4bcedd55dfc549ec8",
+      "title": "Наш еженедельный дайджест стажировок!",
+      "summary": "Наш еженедельный дайджест стажировок! ООО «Финансовые и бухгалтерские консультанты»",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Финунивер",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Финунивер | Центр карьеры",
+      "source_type": "telegram",
+      "source_url": "https://t.me/FinCareer/4340",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.146729+00:00"
+    },
+    {
+      "fingerprint": "52a9eaecfeac395ad7b54f0e",
+      "title": "Всероссийский конкурс эссе «Общество и природа»",
+      "summary": "Всероссийский конкурс эссе «Общество и природа» Научный кружок им. О.Л. Дубовик при поддержке адвокатского бюро «Жаров группа» приглашает студентов принять участие в конкурсе.",
+      "kind": "practice",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Финунивер",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Финунивер | Центр карьеры",
+      "source_type": "telegram",
+      "source_url": "https://t.me/FinCareer/4334",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Практика"
+      ],
+      "created_at": "2026-12-01T15:38:01.146011+00:00"
+    },
+    {
+      "fingerprint": "42680bdfb3768507dac111fe",
+      "title": "Наш еженедельный дайджест стажировок!",
+      "summary": "Наш еженедельный дайджест стажировок! Стажер, кредитные риски",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Финунивер",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Финунивер | Центр карьеры",
+      "source_type": "telegram",
+      "source_url": "https://t.me/FinCareer/4333",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.145775+00:00"
+    },
+    {
+      "fingerprint": "2c53574b6ca9a5e3c27f2515",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Java-разработчик в Удовиченко Анастасия Александровна",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2262",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Менеджмент",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.145664+00:00"
+    },
+    {
+      "fingerprint": "dd25fb24f9bf9d2fc2e3b027",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Практикующий разработчик — Тьютор в IT-школу KIBERone в Шкареда Анастасия Викторовна",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2260",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.145429+00:00"
+    },
+    {
+      "fingerprint": "12aa7169940a46e58e760aa1",
+      "title": "Вакансия для тех, кто хотел бы развиваться в лидгене / Менеджер по лидогенерации и сбору данных / Ou",
+      "summary": "Вакансия для тех, кто хотел бы развиваться в лидгене / Менеджер по лидогенерации и сбору данных / OutCheese Менеджер по лидогенерации и сбору данных",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2258",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Менеджмент",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.145192+00:00"
+    },
+    {
+      "fingerprint": "5d3898600fe8f899a8843aa3",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Java-разработчик в АО СПИИРАН-НТБВТ",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2256",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.144822+00:00"
+    },
+    {
+      "fingerprint": "b6075f088579dfc32b193f9b",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Junior Frontend Developer в Hireway",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2255",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.144695+00:00"
+    },
+    {
+      "fingerprint": "3f5d9fbc6dac29566fd6decf",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Frontend-разработчик в Т-Банк",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2253",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.144469+00:00"
+    },
+    {
+      "fingerprint": "a58099bb18c32c19c764ef7f",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Разработчик RPA в Северсталь. IT & Digital",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2252",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.144325+00:00"
+    },
+    {
+      "fingerprint": "05caa6fb39b35e5eb8ed6f5f",
+      "title": "Младший специалист по тестированию (Junior QA) / Организация качества",
+      "summary": "Младший специалист по тестированию (Junior QA) / Организация качества 40000 - 40000 RUR",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2251",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.144156+00:00"
+    },
+    {
+      "fingerprint": "2ecd97b02b12d69e9edcf0aa",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Java разработчик/Java Developer (стажер) в Aston",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2250",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Менеджмент",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.144008+00:00"
+    },
+    {
+      "fingerprint": "da776b8daf1bcad335f6d833",
+      "title": "DevOps инженер в Wildberries Банк / Wildberries",
+      "summary": "DevOps инженер в Wildberries Банк / Wildberries По всему миру",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2249",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.143846+00:00"
+    },
+    {
+      "fingerprint": "527dbc11b509da67cfa9a860",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Стажёр по автоматизации тестирования на Java в Сбер. IT",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2248",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.143757+00:00"
+    },
+    {
+      "fingerprint": "5740dc805790d3a85ef5ed6b",
+      "title": "Студенческий хакатон MAX — итоги и 5 млн рублей призовых",
+      "summary": "Студенческий хакатон MAX — итоги и 5 млн рублей призовых MAX и Минобрнауки",
+      "kind": "event",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Хакатоны",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Хакатоны || Hackathon list",
+      "source_type": "telegram",
+      "source_url": "https://t.me/Hackathonlist/942",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.143127+00:00"
+    },
+    {
+      "fingerprint": "85ad1358bff7eedd1440150e",
+      "title": "Приглашаем принять участие в Студенческом чемпионате «Кибербезопасность в финансах» Молодежной прогр",
+      "summary": "Приглашаем принять участие в Студенческом чемпионате «Кибербезопасность в финансах» Молодежной программы 365! Киберчемпионат Банка России — командное соревнование для тех, кто учится на ИТ- и ИБ-специальностях. Участников ждет погружение в мир кибербезопасност",
+      "kind": "event",
+      "tracks": [
+        "IT и технологии",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Хакатоны",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Хакатоны || Hackathon list",
+      "source_type": "telegram",
+      "source_url": "https://t.me/Hackathonlist/941",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.142916+00:00"
+    },
+    {
+      "fingerprint": "0911269b261e008dd155ee58",
+      "title": "лекция «AI в 2026 году: как устроены современные AI-продукты» с Дмитрием Ушаковым от RWB",
+      "summary": "лекция «AI в 2026 году: как устроены современные AI-продукты» с Дмитрием Ушаковым от RWB что тебя ждет:",
+      "kind": "event",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge >> Вакансии и стажировки",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge >> Вакансии и стажировки",
+      "source_type": "telegram",
+      "source_url": "https://t.me/offervacancy/2008",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.141340+00:00"
+    },
+    {
+      "fingerprint": "051313772c8f4683624fe58d",
+      "title": "амбассадорская программа ОТП Банка",
+      "summary": "амбассадорская программа ОТП Банка что тебя ждет?",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge >> Вакансии и стажировки",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge >> Вакансии и стажировки",
+      "source_type": "telegram",
+      "source_url": "https://t.me/offervacancy/2006",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.141111+00:00"
+    },
+    {
+      "fingerprint": "847e94ab9aa50018ef762089",
+      "title": "вакансии в Changellenge >>",
+      "summary": "вакансии в Changellenge >> junior менеджер по работе с блогерами и инфопартнерами",
+      "kind": "practice",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge >> Вакансии и стажировки",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge >> Вакансии и стажировки",
+      "source_type": "telegram",
+      "source_url": "https://t.me/offervacancy/1997",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Практика"
+      ],
+      "created_at": "2026-12-01T15:38:01.139869+00:00"
+    },
+    {
+      "fingerprint": "2798811d6eb7e1ab6c719d5f",
+      "title": "сегодня все вакансии из дистриктов",
+      "summary": "сегодня все вакансии из дистриктов junior java-разработчик в Сбер",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Бизнес",
+        "Финансы",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge >> (Telegram)",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge >> (Telegram)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/changellenge/9345",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.139723+00:00"
+    },
+    {
+      "fingerprint": "f6636027a767a4a3b75ed268",
+      "title": "30 ноября 2022 года ChatGPT впервые показали миру, и с тех пор многие делегировали ему почти все сво",
+      "summary": "30 ноября 2022 года ChatGPT впервые показали миру, и с тех пор многие делегировали ему почти все свои дела Но стажировку тебе все же придется искать самому. Мы, кстати, собрали несколько вариантов",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии",
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday (Telegram)",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday (Telegram)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/futru/2377",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Менеджмент",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.139241+00:00"
+    },
+    {
+      "fingerprint": "79576ddcfe5e2c673c049339",
+      "title": "Объявляется набор на факультет движухи",
+      "summary": "Объявляется набор на факультет движухи В универе можно не только закрывать сессии, но и устраивать поводы отвлечься от них. Например, стать",
+      "kind": "practice",
+      "tracks": [
+        "IT и технологии",
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday (Telegram)",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday (Telegram)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/futru/2373",
+      "relevance_score": 0.73,
+      "tags": [
+        "IT",
+        "Финансы",
+        "Практика"
+      ],
+      "created_at": "2026-12-01T15:38:01.138719+00:00"
     },
     {
       "fingerprint": "1a48f71c41a9c9a6f1515c22",
@@ -1519,468 +2382,6 @@
       "created_at": "2026-11-30T21:07:39.211048+00:00"
     },
     {
-      "fingerprint": "4ce1c816affef6ed3538d163",
-      "title": "Хакатон Hack&Change 2026",
-      "summary": "Changellenge >> Хакатон Hack&Change 2026 Пора заявить о себе топ-компаниям. Реши реальный бизнес-кейс и прокачай портфолио для входа в IT Уже идет Участвовать",
-      "kind": "event",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge — Кейс-чемпионаты",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/championships/khakaton-hack-change-2026/?src=chemp",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.210952+00:00"
-    },
-    {
-      "fingerprint": "b7d8738c335f844c32d064f2",
-      "title": "Стажировки для студентов в IT",
-      "summary": "Стажировки для студентов в IT Найдите работу, стажировку или вакансии в IT для программистов без опыта. Получите быстрый оффер вместе с Changellenge >> — вашим карьерный гидом.",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge — Стажировки в IT",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/filter/stazhirovka-v-it/",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210433+00:00"
-    },
-    {
-      "fingerprint": "4dec5933aa3f7f338e18a886",
-      "title": "Стажировки для студентов в IT",
-      "summary": "Стажировки для студентов в IT Найдите работу, стажировку или вакансии в IT для программистов без опыта. Получите быстрый оффер вместе с Changellenge >> — вашим карьерный гидом.",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge — Стажировки в IT",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210397+00:00"
-    },
-    {
-      "fingerprint": "ac93d3aa4c6d0587c7b3fd63",
-      "title": "Подача документов в вузы начнется уже совсем скоро",
-      "summary": "Подача документов в вузы начнется уже совсем скоро , поэтому напоминаем вам, что поступить в Центральный университет можно с грантом до 100%. Если вы участвовали в финале кейс-чемпионата, не забудьте",
-      "kind": "event",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Кейс-чемпионаты (Москва)",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Кейс-чемпионаты (Москва)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/casecontest/337",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.210128+00:00"
-    },
-    {
-      "fingerprint": "dbd2186b2d62501fd35d7a85",
-      "title": "#офисы@amirsarakov",
-      "summary": "#офисы@amirsarakov В гостях у наших партнеров из РБК. Регулярно взаимодействуем по линии PR и рынке труда. Оказывается, у коллег есть отдельная программа стажировок",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "ВРаботе",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "ВРаботе | Стажировки для студентов",
-      "source_type": "telegram",
-      "source_url": "https://t.me/vrabote_me/4639",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.209724+00:00"
-    },
-    {
-      "fingerprint": "886efc060da945235a8a1d5a",
-      "title": "Наш еженедельный дайджест стажировок!",
-      "summary": "Наш еженедельный дайджест стажировок! Стажер PR-отдела",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Финунивер",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Финунивер | Центр карьеры",
-      "source_type": "telegram",
-      "source_url": "https://t.me/FinCareer/4345",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.209201+00:00"
-    },
-    {
-      "fingerprint": "f1d2f5c4bcedd55dfc549ec8",
-      "title": "Наш еженедельный дайджест стажировок!",
-      "summary": "Наш еженедельный дайджест стажировок! ООО «Финансовые и бухгалтерские консультанты»",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Финунивер",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Финунивер | Центр карьеры",
-      "source_type": "telegram",
-      "source_url": "https://t.me/FinCareer/4340",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.208916+00:00"
-    },
-    {
-      "fingerprint": "52a9eaecfeac395ad7b54f0e",
-      "title": "Всероссийский конкурс эссе «Общество и природа»",
-      "summary": "Всероссийский конкурс эссе «Общество и природа» Научный кружок им. О.Л. Дубовик при поддержке адвокатского бюро «Жаров группа» приглашает студентов принять участие в конкурсе.",
-      "kind": "practice",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Финунивер",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Финунивер | Центр карьеры",
-      "source_type": "telegram",
-      "source_url": "https://t.me/FinCareer/4334",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Практика"
-      ],
-      "created_at": "2026-11-30T21:07:39.208485+00:00"
-    },
-    {
-      "fingerprint": "42680bdfb3768507dac111fe",
-      "title": "Наш еженедельный дайджест стажировок!",
-      "summary": "Наш еженедельный дайджест стажировок! Стажер, кредитные риски",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Финунивер",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Финунивер | Центр карьеры",
-      "source_type": "telegram",
-      "source_url": "https://t.me/FinCareer/4333",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.208351+00:00"
-    },
-    {
-      "fingerprint": "12aa7169940a46e58e760aa1",
-      "title": "Вакансия для тех, кто хотел бы развиваться в лидгене / Менеджер по лидогенерации и сбору данных / Ou",
-      "summary": "Вакансия для тех, кто хотел бы развиваться в лидгене / Менеджер по лидогенерации и сбору данных / OutCheese Менеджер по лидогенерации и сбору данных",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2258",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Менеджмент",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.208196+00:00"
-    },
-    {
-      "fingerprint": "5d3898600fe8f899a8843aa3",
-      "title": "Подборка стажировок",
-      "summary": "Подборка стажировок Java-разработчик в АО СПИИРАН-НТБВТ",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2256",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207967+00:00"
-    },
-    {
-      "fingerprint": "b6075f088579dfc32b193f9b",
-      "title": "Подборка стажировок",
-      "summary": "Подборка стажировок Junior Frontend Developer в Hireway",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2255",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207901+00:00"
-    },
-    {
-      "fingerprint": "3f5d9fbc6dac29566fd6decf",
-      "title": "Подборка стажировок",
-      "summary": "Подборка стажировок Frontend-разработчик в Т-Банк",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2253",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207771+00:00"
-    },
-    {
-      "fingerprint": "a58099bb18c32c19c764ef7f",
-      "title": "Подборка стажировок",
-      "summary": "Подборка стажировок Разработчик RPA в Северсталь. IT & Digital",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2252",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207689+00:00"
-    },
-    {
-      "fingerprint": "05caa6fb39b35e5eb8ed6f5f",
-      "title": "Младший специалист по тестированию (Junior QA) / Организация качества",
-      "summary": "Младший специалист по тестированию (Junior QA) / Организация качества 40000 - 40000 RUR",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2251",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207593+00:00"
-    },
-    {
-      "fingerprint": "2ecd97b02b12d69e9edcf0aa",
-      "title": "Подборка стажировок",
-      "summary": "Подборка стажировок Java разработчик/Java Developer (стажер) в Aston",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2250",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Менеджмент",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207509+00:00"
-    },
-    {
-      "fingerprint": "da776b8daf1bcad335f6d833",
-      "title": "DevOps инженер в Wildberries Банк / Wildberries",
-      "summary": "DevOps инженер в Wildberries Банк / Wildberries По всему миру",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2249",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207419+00:00"
-    },
-    {
-      "fingerprint": "527dbc11b509da67cfa9a860",
-      "title": "Подборка стажировок",
-      "summary": "Подборка стажировок Стажёр по автоматизации тестирования на Java в Сбер. IT",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Финансы",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2248",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207372+00:00"
-    },
-    {
       "fingerprint": "27e3f1c6dc3c2e8a904b71d0",
       "title": "Подборка стажировок",
       "summary": "Подборка стажировок Software Engineer (Go, Junior / Middle) в ОсОО ПэйБридж",
@@ -2004,182 +2405,6 @@
         "Стажировка"
       ],
       "created_at": "2026-11-30T21:07:39.207276+00:00"
-    },
-    {
-      "fingerprint": "5740dc805790d3a85ef5ed6b",
-      "title": "Студенческий хакатон MAX — итоги и 5 млн рублей призовых",
-      "summary": "Студенческий хакатон MAX — итоги и 5 млн рублей призовых MAX и Минобрнауки",
-      "kind": "event",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Хакатоны",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Хакатоны || Hackathon list",
-      "source_type": "telegram",
-      "source_url": "https://t.me/Hackathonlist/942",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.206842+00:00"
-    },
-    {
-      "fingerprint": "85ad1358bff7eedd1440150e",
-      "title": "Приглашаем принять участие в Студенческом чемпионате «Кибербезопасность в финансах» Молодежной прогр",
-      "summary": "Приглашаем принять участие в Студенческом чемпионате «Кибербезопасность в финансах» Молодежной программы 365! Киберчемпионат Банка России — командное соревнование для тех, кто учится на ИТ- и ИБ-специальностях. Участников ждет погружение в мир кибербезопасност",
-      "kind": "event",
-      "tracks": [
-        "IT и технологии",
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Хакатоны",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Хакатоны || Hackathon list",
-      "source_type": "telegram",
-      "source_url": "https://t.me/Hackathonlist/941",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.206724+00:00"
-    },
-    {
-      "fingerprint": "0911269b261e008dd155ee58",
-      "title": "лекция «AI в 2026 году: как устроены современные AI-продукты» с Дмитрием Ушаковым от RWB",
-      "summary": "лекция «AI в 2026 году: как устроены современные AI-продукты» с Дмитрием Ушаковым от RWB что тебя ждет:",
-      "kind": "event",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge >> Вакансии и стажировки",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge >> Вакансии и стажировки",
-      "source_type": "telegram",
-      "source_url": "https://t.me/offervacancy/2008",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.205866+00:00"
-    },
-    {
-      "fingerprint": "051313772c8f4683624fe58d",
-      "title": "амбассадорская программа ОТП Банка",
-      "summary": "амбассадорская программа ОТП Банка что тебя ждет?",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge >> Вакансии и стажировки",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge >> Вакансии и стажировки",
-      "source_type": "telegram",
-      "source_url": "https://t.me/offervacancy/2006",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.205729+00:00"
-    },
-    {
-      "fingerprint": "847e94ab9aa50018ef762089",
-      "title": "вакансии в Changellenge >>",
-      "summary": "вакансии в Changellenge >> junior менеджер по работе с блогерами и инфопартнерами",
-      "kind": "practice",
-      "tracks": [
-        "IT и технологии",
-        "Бизнес",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge >> Вакансии и стажировки",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge >> Вакансии и стажировки",
-      "source_type": "telegram",
-      "source_url": "https://t.me/offervacancy/1997",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Бизнес",
-        "Практика"
-      ],
-      "created_at": "2026-11-30T21:07:39.205002+00:00"
-    },
-    {
-      "fingerprint": "f6636027a767a4a3b75ed268",
-      "title": "30 ноября 2022 года ChatGPT впервые показали миру, и с тех пор многие делегировали ему почти все сво",
-      "summary": "30 ноября 2022 года ChatGPT впервые показали миру, и с тех пор многие делегировали ему почти все свои дела Но стажировку тебе все же придется искать самому. Мы, кстати, собрали несколько вариантов",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday (Telegram)",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday (Telegram)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/futru/2377",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Менеджмент",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.204645+00:00"
-    },
-    {
-      "fingerprint": "79576ddcfe5e2c673c049339",
-      "title": "Объявляется набор на факультет движухи",
-      "summary": "Объявляется набор на факультет движухи В универе можно не только закрывать сессии, но и устраивать поводы отвлечься от них. Например, стать",
-      "kind": "practice",
-      "tracks": [
-        "IT и технологии",
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday (Telegram)",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday (Telegram)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/futru/2373",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Финансы",
-        "Практика"
-      ],
-      "created_at": "2026-11-30T21:07:39.204344+00:00"
     },
     {
       "fingerprint": "66c41b399a3d1168226cfce5",
@@ -2285,31 +2510,6 @@
       "created_at": "2026-11-30T07:43:09.669515+00:00"
     },
     {
-      "fingerprint": "d23119433df7f25266f44b7a",
-      "title": "Лидерская программа Гибкий график Приходи за карьерой – оставайся по любви Присоединяйся к программе",
-      "summary": "Лидерская программа Гибкий график Приходи за карьерой – оставайся по любви Присоединяйся к программе ускоренного карьерного роста и стань менеджером предприятия за 4 месяца в ведущей компании! Приём заявок до: 31 декабря",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии",
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday — Стажировки Москва",
-      "source_type": "website",
-      "source_url": "https://fut.ru/internship/vkusno-i-tochka/managers-i-tochka?utm_source=fut&utm_medium=catalog",
-      "relevance_score": 0.73,
-      "tags": [
-        "IT",
-        "Менеджмент",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-29T22:37:42.654768+00:00"
-    },
-    {
       "fingerprint": "ec9b7910ac8f60eca11b84fd",
       "title": "Подборка стажировок",
       "summary": "Подборка стажировок Backend-разработчик Bitrix/PHP (стажер) в Лоция",
@@ -2402,7 +2602,7 @@
         "IT",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.212326+00:00"
+      "created_at": "2026-12-01T15:38:01.151842+00:00"
     },
     {
       "fingerprint": "a826d43e9d19198c749e6a36",
@@ -2425,7 +2625,7 @@
         "IT",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.212255+00:00"
+      "created_at": "2026-12-01T15:38:01.151727+00:00"
     },
     {
       "fingerprint": "32a7d49153bb1c60d33256b1",
@@ -2448,7 +2648,214 @@
         "IT",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.212183+00:00"
+      "created_at": "2026-12-01T15:38:01.151618+00:00"
+    },
+    {
+      "fingerprint": "efd71f475e0b185688d3ce6a",
+      "title": "Лидерская программа Стань лидером направления за 2 года! Программа для целеустремленных выпускников ",
+      "summary": "Лидерская программа Стань лидером направления за 2 года! Программа для целеустремленных выпускников вузов, мечтающих построить молниеносную карьеру с зарплатой от 170 000 руб Ждем открытия набора",
+      "kind": "internship",
+      "tracks": [
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": "от 170 000 руб",
+      "source_name": "FutureToday — IT-стажировки",
+      "source_type": "website",
+      "source_url": "https://it.fut.ru/internship/mars/curiosity-it?utm_source=fut&utm_medium=catalog",
+      "relevance_score": 0.7,
+      "tags": [
+        "Менеджмент",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150980+00:00"
+    },
+    {
+      "fingerprint": "b5505de4dfb99bd1374f1008",
+      "title": "Стажер производственных и цифровых проектов",
+      "summary": "Стажер производственных и цифровых проектов 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Офис Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": "110 000 ₽",
+      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/intern-in-production-and-digital-projects-procter-gamble-novomoskovsk-/",
+      "relevance_score": 0.7,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150134+00:00"
+    },
+    {
+      "fingerprint": "f04b3b06665c2e39ec44ac65",
+      "title": "Стажер отдела финансов",
+      "summary": "Стажер отдела финансов 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Гибрид Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "Финансы"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": "110 000 ₽",
+      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/finance-intern-procter-gamble-novomoskovsk-/",
+      "relevance_score": 0.7,
+      "tags": [
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150084+00:00"
+    },
+    {
+      "fingerprint": "6f7e38137bc410300d30f0d4",
+      "title": "Стажер в отдел эксплуатации и технического обслуживания",
+      "summary": "Стажер в отдел эксплуатации и технического обслуживания 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Офис Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": "110 000 ₽",
+      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/intern-in-the-operations-and-maintenance-department-procter-gamble-novomoskovsk-/",
+      "relevance_score": 0.7,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150044+00:00"
+    },
+    {
+      "fingerprint": "be613ad4286eba2297206202",
+      "title": "Стажер на производстве",
+      "summary": "Стажер на производстве 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Офис Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": "110 000 ₽",
+      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/production-intern-procter-gamble-novomoskovsk-/",
+      "relevance_score": 0.7,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149944+00:00"
+    },
+    {
+      "fingerprint": "68ad05ddb43d4cacbc13626e",
+      "title": "«Магнит» ищет стажёра в HR-цифру, но финал отбора пройдёт не в кабинете, а в кадре!",
+      "summary": "«Магнит» ищет стажёра в HR-цифру, но финал отбора пройдёт не в кабинете, а в кадре! Участвуй в шоу «Быстрые собеседования» со звёздными ведущими.",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "ВРаботе",
+      "deadline": null,
+      "compensation": "от 60 000 ₽",
+      "source_name": "ВРаботе | Стажировки для студентов",
+      "source_type": "telegram",
+      "source_url": "https://t.me/vrabote_me/4649",
+      "relevance_score": 0.7,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.148574+00:00"
+    },
+    {
+      "fingerprint": "2279cc957617d15b6b447d69",
+      "title": "Стажёр дизайнер",
+      "summary": "Стажёр дизайнер 53 000 — 65 000 ₽ (по данным «Зарплатомера» SuperJob)",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "ВРаботе",
+      "deadline": null,
+      "compensation": "65 000 ₽",
+      "source_name": "ВРаботе | Стажировки для студентов",
+      "source_type": "telegram",
+      "source_url": "https://t.me/vrabote_me/4647",
+      "relevance_score": 0.7,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.148416+00:00"
+    },
+    {
+      "fingerprint": "e80d9f09d684e24053daf950",
+      "title": "Стажер в SMM",
+      "summary": "52 000 — 62 000 ₽ (по данным «Зарплатомера» SuperJob) https://superjob.ru/i/Q6jT7",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "ВРаботе",
+      "deadline": null,
+      "compensation": "62 000 ₽",
+      "source_name": "ВРаботе | Стажировки для студентов",
+      "source_type": "telegram",
+      "source_url": "https://t.me/vrabote_me/4634",
+      "relevance_score": 0.7,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.147726+00:00"
+    },
+    {
+      "fingerprint": "77f9c35d4bb3d65aa7d7d705",
+      "title": "Стажер DevOps / Mediascope",
+      "summary": "Стажер DevOps / Mediascope 42 000 ₽ за месяц, до вычета налогов",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": "42 000 ₽",
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2254",
+      "relevance_score": 0.7,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.144554+00:00"
     },
     {
       "fingerprint": "ba62b991373a029b90e0420c",
@@ -2474,213 +2881,6 @@
       "created_at": "2026-11-30T21:07:39.211238+00:00"
     },
     {
-      "fingerprint": "6f7e38137bc410300d30f0d4",
-      "title": "Стажер в отдел эксплуатации и технического обслуживания",
-      "summary": "Стажер в отдел эксплуатации и технического обслуживания 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Офис Стажировка",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": "110 000 ₽",
-      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/intern-in-the-operations-and-maintenance-department-procter-gamble-novomoskovsk-/",
-      "relevance_score": 0.7,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210846+00:00"
-    },
-    {
-      "fingerprint": "f04b3b06665c2e39ec44ac65",
-      "title": "Стажер отдела финансов",
-      "summary": "Стажер отдела финансов 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Гибрид Стажировка",
-      "kind": "internship",
-      "tracks": [
-        "Финансы"
-      ],
-      "city": "Гибрид (Москва)",
-      "format": "Гибрид",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": "110 000 ₽",
-      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/finance-intern-procter-gamble-novomoskovsk-/",
-      "relevance_score": 0.7,
-      "tags": [
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210811+00:00"
-    },
-    {
-      "fingerprint": "be613ad4286eba2297206202",
-      "title": "Стажер на производстве",
-      "summary": "Стажер на производстве 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Офис Стажировка",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": "110 000 ₽",
-      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/production-intern-procter-gamble-novomoskovsk-/",
-      "relevance_score": 0.7,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210784+00:00"
-    },
-    {
-      "fingerprint": "b5505de4dfb99bd1374f1008",
-      "title": "Стажер производственных и цифровых проектов",
-      "summary": "Стажер производственных и цифровых проектов 110 000 ₽ Просмотрено Новомосковск Полный день Нет опыта Офис Стажировка",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": "110 000 ₽",
-      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/intern-in-production-and-digital-projects-procter-gamble-novomoskovsk-/",
-      "relevance_score": 0.7,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210727+00:00"
-    },
-    {
-      "fingerprint": "68ad05ddb43d4cacbc13626e",
-      "title": "«Магнит» ищет стажёра в HR-цифру, но финал отбора пройдёт не в кабинете, а в кадре!",
-      "summary": "«Магнит» ищет стажёра в HR-цифру, но финал отбора пройдёт не в кабинете, а в кадре! Участвуй в шоу «Быстрые собеседования» со звёздными ведущими.",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "ВРаботе",
-      "deadline": null,
-      "compensation": "от 60 000 ₽",
-      "source_name": "ВРаботе | Стажировки для студентов",
-      "source_type": "telegram",
-      "source_url": "https://t.me/vrabote_me/4649",
-      "relevance_score": 0.7,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.209966+00:00"
-    },
-    {
-      "fingerprint": "2279cc957617d15b6b447d69",
-      "title": "Стажёр дизайнер",
-      "summary": "Стажёр дизайнер 53 000 — 65 000 ₽ (по данным «Зарплатомера» SuperJob)",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "ВРаботе",
-      "deadline": null,
-      "compensation": "65 000 ₽",
-      "source_name": "ВРаботе | Стажировки для студентов",
-      "source_type": "telegram",
-      "source_url": "https://t.me/vrabote_me/4647",
-      "relevance_score": 0.7,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.209867+00:00"
-    },
-    {
-      "fingerprint": "e80d9f09d684e24053daf950",
-      "title": "Стажер в SMM",
-      "summary": "52 000 — 62 000 ₽ (по данным «Зарплатомера» SuperJob) https://superjob.ru/i/Q6jT7",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "ВРаботе",
-      "deadline": null,
-      "compensation": "62 000 ₽",
-      "source_name": "ВРаботе | Стажировки для студентов",
-      "source_type": "telegram",
-      "source_url": "https://t.me/vrabote_me/4634",
-      "relevance_score": 0.7,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.209427+00:00"
-    },
-    {
-      "fingerprint": "77f9c35d4bb3d65aa7d7d705",
-      "title": "Стажер DevOps / Mediascope",
-      "summary": "Стажер DevOps / Mediascope 42 000 ₽ за месяц, до вычета налогов",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": "42 000 ₽",
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2254",
-      "relevance_score": 0.7,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.207822+00:00"
-    },
-    {
-      "fingerprint": "efd71f475e0b185688d3ce6a",
-      "title": "Лидерская программа Стань лидером направления за 2 года! Программа для целеустремленных выпускников ",
-      "summary": "Лидерская программа Стань лидером направления за 2 года! Программа для целеустремленных выпускников вузов, мечтающих построить молниеносную карьеру с зарплатой от 170 000 руб Ждем открытия набора",
-      "kind": "internship",
-      "tracks": [
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": "от 170 000 руб",
-      "source_name": "FutureToday — IT-стажировки",
-      "source_type": "website",
-      "source_url": "https://it.fut.ru/internship/mars/curiosity-it?utm_source=fut&utm_medium=catalog",
-      "relevance_score": 0.7,
-      "tags": [
-        "Менеджмент",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-29T22:37:42.655492+00:00"
-    },
-    {
       "fingerprint": "59ca5f7f92858f585211e8b9",
       "title": "Go Management",
       "summary": "Набор закрыт Go Management Запускаем продукты и проекты на стажировке в Городских сервисах Яндекса",
@@ -2701,7 +2901,7 @@
         "IT",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.212368+00:00"
+      "created_at": "2026-12-01T15:38:01.151889+00:00"
     },
     {
       "fingerprint": "ab568924be8296ff229d0083",
@@ -2724,7 +2924,7 @@
         "Бизнес",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.212290+00:00"
+      "created_at": "2026-12-01T15:38:01.151793+00:00"
     },
     {
       "fingerprint": "d854ed37ee45ec3543893afe",
@@ -2747,7 +2947,7 @@
         "Бизнес",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.212216+00:00"
+      "created_at": "2026-12-01T15:38:01.151668+00:00"
     },
     {
       "fingerprint": "aa254774d8da04ed44d516f4",
@@ -2770,7 +2970,7 @@
         "Финансы",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.212143+00:00"
+      "created_at": "2026-12-01T15:38:01.151556+00:00"
     },
     {
       "fingerprint": "8583c22c8df74463d70dcbde",
@@ -2793,53 +2993,7 @@
         "Бизнес",
         "Мероприятие"
       ],
-      "created_at": "2026-11-30T21:07:39.212082+00:00"
-    },
-    {
-      "fingerprint": "8b6c6e1dfb894f10e2da4bea",
-      "title": "Крупнейший анонс-канал хакатонов",
-      "summary": "Онлайн Крупнейший анонс-канал хакатонов 1 февраля 2029 г.",
-      "kind": "event",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Hacklist",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Hacklist — Календарь хакатонов",
-      "source_type": "website",
-      "source_url": "https://hacklist.ru/hackathons/hackathons/",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.212034+00:00"
-    },
-    {
-      "fingerprint": "2874ea0f7059279a95989e63",
-      "title": "Студенческий чемпионат «Кибербезопасность в финансах» 365",
-      "summary": "Онлайн, Офлайн (Екатеринбург) Студенческий чемпионат «Кибербезопасность в финансах» 365 3 декабря 2026 г. Призовой фонд Для студентов Призовой фонд Командное соревнование",
-      "kind": "event",
-      "tracks": [
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Hacklist",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Hacklist — Календарь хакатонов",
-      "source_type": "website",
-      "source_url": "https://hacklist.ru/itevents/studencheskiy-chempionat-kiberbezopasnost-v-finansah-365/",
-      "relevance_score": 0.65,
-      "tags": [
-        "Финансы",
-        "Мероприятие"
-      ],
-      "created_at": "2026-11-30T21:07:39.211940+00:00"
+      "created_at": "2026-12-01T15:38:01.151462+00:00"
     },
     {
       "fingerprint": "46b72db7c50becbb909a7865",
@@ -2862,7 +3016,375 @@
         "IT",
         "Стажировка"
       ],
-      "created_at": "2026-11-30T21:07:39.211893+00:00"
+      "created_at": "2026-12-01T15:38:01.151386+00:00"
+    },
+    {
+      "fingerprint": "8b6c6e1dfb894f10e2da4bea",
+      "title": "Крупнейший анонс-канал хакатонов",
+      "summary": "Онлайн Крупнейший анонс-канал хакатонов 1 февраля 2029 г.",
+      "kind": "event",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Hacklist",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Hacklist — Календарь хакатонов",
+      "source_type": "website",
+      "source_url": "https://hacklist.ru/hackathons/hackathons/",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.151300+00:00"
+    },
+    {
+      "fingerprint": "2874ea0f7059279a95989e63",
+      "title": "Студенческий чемпионат «Кибербезопасность в финансах» 365",
+      "summary": "Онлайн, Офлайн (Екатеринбург) Студенческий чемпионат «Кибербезопасность в финансах» 365 3 декабря 2026 г. Призовой фонд Для студентов Призовой фонд Командное соревнование",
+      "kind": "event",
+      "tracks": [
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Hacklist",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Hacklist — Календарь хакатонов",
+      "source_type": "website",
+      "source_url": "https://hacklist.ru/itevents/studencheskiy-chempionat-kiberbezopasnost-v-finansah-365/",
+      "relevance_score": 0.65,
+      "tags": [
+        "Финансы",
+        "Мероприятие"
+      ],
+      "created_at": "2026-12-01T15:38:01.151149+00:00"
+    },
+    {
+      "fingerprint": "9fb07909f2f77f85ab25af07",
+      "title": "Гибрид Гибкий график Всем нужен кибербез, кибербезу нужен ты Применяй навыки на реальных ИТ-проектах",
+      "summary": "Гибрид Гибкий график Всем нужен кибербез, кибербезу нужен ты Применяй навыки на реальных ИТ-проектах с поддержкой наставника и получи возможность работать в ИТ на стажировке Solar Start Ждем открытия набора",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — IT-стажировки",
+      "source_type": "website",
+      "source_url": "https://it.fut.ru/internship/solar/internship-solar?utm_source=fut&utm_medium=catalog",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.151079+00:00"
+    },
+    {
+      "fingerprint": "3b70796460f80993f341a569",
+      "title": "Стажировки и другие программы",
+      "summary": "Стажировки и другие программы",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — IT-стажировки",
+      "source_type": "website",
+      "source_url": "https://it.fut.ru/internship",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150886+00:00"
+    },
+    {
+      "fingerprint": "dd1bf02fd7f7330f0691c856",
+      "title": "Гибкий график Гибрид Результат твоих решений Школа Level — это оплачиваемая стажёрская программа. В ",
+      "summary": "Гибкий график Гибрид Результат твоих решений Школа Level — это оплачиваемая стажёрская программа. В течение полугода стажеры активно участвуют в реальных проектах во всех дирекциях компании Приём заявок до: 31 декабря",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — Стажировки Москва",
+      "source_type": "website",
+      "source_url": "https://fut.ru/internship/level/level-school?utm_source=fut&utm_medium=catalog",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150849+00:00"
+    },
+    {
+      "fingerprint": "a6d7275e11b89a08ed62cc4d",
+      "title": "Берут выпускников Гибкий график Построй свою карьеру в Банке вместе с ВТБ! Оплачиваемая стажировка д",
+      "summary": "Берут выпускников Гибкий график Построй свою карьеру в Банке вместе с ВТБ! Оплачиваемая стажировка для выпускников и студентов старших курсов без опыта работы в Банке ВТБ Приём заявок до: 31 декабря",
+      "kind": "internship",
+      "tracks": [
+        "Финансы"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — Стажировки Москва",
+      "source_type": "website",
+      "source_url": "https://fut.ru/internship/vtb/vtb-yunior-reg-set?utm_source=fut&utm_medium=catalog",
+      "relevance_score": 0.65,
+      "tags": [
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150637+00:00"
+    },
+    {
+      "fingerprint": "2b316c8569bfbe2060612921",
+      "title": "Твоя карьерная прайм-эра Стажировка в аудите Kept для студентов последних курсов. Официальное трудоу",
+      "summary": "Твоя карьерная прайм-эра Стажировка в аудите Kept для студентов последних курсов. Официальное трудоустройство, гибридный формат работы, конкурентоспособная зарплата Приём заявок до: 31 декабря",
+      "kind": "internship",
+      "tracks": [
+        "Финансы"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — Стажировки Москва",
+      "source_type": "website",
+      "source_url": "https://fut.ru/internship/kept/kept-audit?utm_source=fut&utm_medium=catalog",
+      "relevance_score": 0.65,
+      "tags": [
+        "Финансы",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150544+00:00"
+    },
+    {
+      "fingerprint": "1cc128fa16478cec1c46767a",
+      "title": "Лидерская программа для тебя Стань участником глобального проекта, а затем руководителем структурног",
+      "summary": "Лидерская программа для тебя Стань участником глобального проекта, а затем руководителем структурного подразделения. Программа индивидуального развития на год Приём заявок до: 31 мая",
+      "kind": "internship",
+      "tracks": [
+        "Менеджмент"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — Стажировки Москва",
+      "source_type": "website",
+      "source_url": "https://fut.ru/internship/lukoil/lukoil-perspektiva?utm_source=fut&utm_medium=catalog",
+      "relevance_score": 0.65,
+      "tags": [
+        "Менеджмент",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150449+00:00"
+    },
+    {
+      "fingerprint": "be4f9be6b1dadcdf36938537",
+      "title": "Стажировки и другие программы",
+      "summary": "Стажировки и другие программы",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday — Стажировки Москва",
+      "source_type": "website",
+      "source_url": "https://fut.ru/internship",
+      "relevance_score": 0.65,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.150255+00:00"
+    },
+    {
+      "fingerprint": "e34419eb075295b2be0cdd01",
+      "title": "Новомосковск Полный день Нет опыта Офис Стажировка",
+      "summary": "Новомосковск Полный день Нет опыта Офис Стажировка",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/filter/vakansii-novomoskovsk/",
+      "relevance_score": 0.65,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149989+00:00"
+    },
+    {
+      "fingerprint": "ebd772a71ca0f284603b073f",
+      "title": "Стажер в команду машинного обучения (AI/ML Intern)",
+      "summary": "Стажер в команду машинного обучения (AI/ML Intern) Просмотрено Полный день Нет опыта Удаленно Работодатель нового поколения",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge — Стажировки в IT",
+      "source_type": "website",
+      "source_url": "https://changellenge.com/vacancy/stazher-v-komandu-mashinnogo-obucheniya-ai-ml-intern-alfa-bank/",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.149604+00:00"
+    },
+    {
+      "fingerprint": "aea5e36c5413e8906e77af94",
+      "title": "Хотите попасть на оплачиваемую стажировку ПРОЕКТ.Ф в",
+      "summary": "Хотите попасть на оплачиваемую стажировку ПРОЕКТ.Ф в Быстрый способ познакомиться с HR: короткое 10-минутное онлайн-интервью.",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Финунивер",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Финунивер | Центр карьеры",
+      "source_type": "telegram",
+      "source_url": "https://t.me/FinCareer/4336",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.146229+00:00"
+    },
+    {
+      "fingerprint": "b08b91570eed666d90418935",
+      "title": "Подборка стажировок",
+      "summary": "Подборка стажировок Инженер-программист в Гродноводоканал, ГП",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "IT-стажировки и обучение",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "IT-стажировки и обучение",
+      "source_type": "telegram",
+      "source_url": "https://t.me/it_interns/2259",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.145288+00:00"
+    },
+    {
+      "fingerprint": "23d6ce40965f04e33fc385b6",
+      "title": "участник программы Data Science Bootcamp от Авито",
+      "summary": "участник программы Data Science Bootcamp от Авито что тебя ждет:",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Гибрид (Москва)",
+      "format": "Гибрид",
+      "organization": "Changellenge >> Вакансии и стажировки",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge >> Вакансии и стажировки",
+      "source_type": "telegram",
+      "source_url": "https://t.me/offervacancy/2010",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.141608+00:00"
+    },
+    {
+      "fingerprint": "43e259bc6884b82263baf561",
+      "title": "курс-сериал от VK Education",
+      "summary": "курс-сериал от VK Education что тебя ждет?",
+      "kind": "internship",
+      "tracks": [
+        "IT и технологии"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "Changellenge >> Вакансии и стажировки",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "Changellenge >> Вакансии и стажировки",
+      "source_type": "telegram",
+      "source_url": "https://t.me/offervacancy/2005",
+      "relevance_score": 0.65,
+      "tags": [
+        "IT",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.140959+00:00"
+    },
+    {
+      "fingerprint": "71f782a8bc0cecef168e7c4f",
+      "title": "Что такое безумие? Безумие — это повторение одного и того же…",
+      "summary": "Что такое безумие? Безумие — это повторение одного и того же… А как не повторить безумно большой анонс? На стажировке в",
+      "kind": "internship",
+      "tracks": [
+        "Бизнес"
+      ],
+      "city": "Онлайн",
+      "format": "Онлайн",
+      "organization": "FutureToday (Telegram)",
+      "deadline": null,
+      "compensation": null,
+      "source_name": "FutureToday (Telegram)",
+      "source_type": "telegram",
+      "source_url": "https://t.me/futru/2370",
+      "relevance_score": 0.65,
+      "tags": [
+        "Бизнес",
+        "Стажировка"
+      ],
+      "created_at": "2026-12-01T15:38:01.138320+00:00"
     },
     {
       "fingerprint": "33ebe65cf9d6577dbe537958",
@@ -2957,29 +3479,6 @@
       "created_at": "2026-11-30T21:07:39.211655+00:00"
     },
     {
-      "fingerprint": "3b70796460f80993f341a569",
-      "title": "Стажировки и другие программы",
-      "summary": "Стажировки и другие программы",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday — IT-стажировки",
-      "source_type": "website",
-      "source_url": "https://it.fut.ru/internship",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.211594+00:00"
-    },
-    {
       "fingerprint": "fa8b1efc5a8cc1e3313c4a0d",
       "title": "Берут выпускников Открывай новые возможности Твоя возможность начать карьеру в международной компани",
       "summary": "Берут выпускников Открывай новые возможности Твоя возможность начать карьеру в международной компании, обучаясь в вузе: каждая стажировка — реальный проект с целями и прокачкой компетенций Приём заявок до: 31 декабря",
@@ -3072,167 +3571,6 @@
       "created_at": "2026-11-30T21:07:39.211372+00:00"
     },
     {
-      "fingerprint": "1cc128fa16478cec1c46767a",
-      "title": "Лидерская программа для тебя Стань участником глобального проекта, а затем руководителем структурног",
-      "summary": "Лидерская программа для тебя Стань участником глобального проекта, а затем руководителем структурного подразделения. Программа индивидуального развития на год Приём заявок до: 31 мая",
-      "kind": "internship",
-      "tracks": [
-        "Менеджмент"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday — Стажировки Москва",
-      "source_type": "website",
-      "source_url": "https://fut.ru/internship/lukoil/lukoil-perspektiva?utm_source=fut&utm_medium=catalog",
-      "relevance_score": 0.65,
-      "tags": [
-        "Менеджмент",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.211173+00:00"
-    },
-    {
-      "fingerprint": "be4f9be6b1dadcdf36938537",
-      "title": "Стажировки и другие программы",
-      "summary": "Стажировки и другие программы",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday — Стажировки Москва",
-      "source_type": "website",
-      "source_url": "https://fut.ru/internship",
-      "relevance_score": 0.65,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210993+00:00"
-    },
-    {
-      "fingerprint": "e34419eb075295b2be0cdd01",
-      "title": "Новомосковск Полный день Нет опыта Офис Стажировка",
-      "summary": "Новомосковск Полный день Нет опыта Офис Стажировка",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge — Бизнес-стажировки (Москва)",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/filter/vakansii-novomoskovsk/",
-      "relevance_score": 0.65,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.210757+00:00"
-    },
-    {
-      "fingerprint": "aea5e36c5413e8906e77af94",
-      "title": "Хотите попасть на оплачиваемую стажировку ПРОЕКТ.Ф в",
-      "summary": "Хотите попасть на оплачиваемую стажировку ПРОЕКТ.Ф в Быстрый способ познакомиться с HR: короткое 10-минутное онлайн-интервью.",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Финунивер",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Финунивер | Центр карьеры",
-      "source_type": "telegram",
-      "source_url": "https://t.me/FinCareer/4336",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.208613+00:00"
-    },
-    {
-      "fingerprint": "b08b91570eed666d90418935",
-      "title": "Подборка стажировок",
-      "summary": "Подборка стажировок Инженер-программист в Гродноводоканал, ГП",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "IT-стажировки и обучение",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "IT-стажировки и обучение",
-      "source_type": "telegram",
-      "source_url": "https://t.me/it_interns/2259",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.208252+00:00"
-    },
-    {
-      "fingerprint": "43e259bc6884b82263baf561",
-      "title": "курс-сериал от VK Education",
-      "summary": "курс-сериал от VK Education что тебя ждет?",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge >> Вакансии и стажировки",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge >> Вакансии и стажировки",
-      "source_type": "telegram",
-      "source_url": "https://t.me/offervacancy/2005",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.205644+00:00"
-    },
-    {
-      "fingerprint": "71f782a8bc0cecef168e7c4f",
-      "title": "Что такое безумие? Безумие — это повторение одного и того же…",
-      "summary": "Что такое безумие? Безумие — это повторение одного и того же… А как не повторить безумно большой анонс? На стажировке в",
-      "kind": "internship",
-      "tracks": [
-        "Бизнес"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday (Telegram)",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday (Telegram)",
-      "source_type": "telegram",
-      "source_url": "https://t.me/futru/2370",
-      "relevance_score": 0.65,
-      "tags": [
-        "Бизнес",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T21:07:39.204103+00:00"
-    },
-    {
       "fingerprint": "1a5e1c90e741ec91584b8592",
       "title": "Гибрид Цели, достойные тебя Во время стажировки, ты будешь взаимодействовать с разными командами и р",
       "summary": "Гибрид Цели, достойные тебя Во время стажировки, ты будешь взаимодействовать с разными командами и раскроешь свой потенциал в компании! Ждем открытия набора",
@@ -3254,29 +3592,6 @@
         "Стажировка"
       ],
       "created_at": "2026-11-30T07:43:09.676221+00:00"
-    },
-    {
-      "fingerprint": "9fb07909f2f77f85ab25af07",
-      "title": "Гибрид Гибкий график Всем нужен кибербез, кибербезу нужен ты Применяй навыки на реальных ИТ-проектах",
-      "summary": "Гибрид Гибкий график Всем нужен кибербез, кибербезу нужен ты Применяй навыки на реальных ИТ-проектах с поддержкой наставника и получи возможность работать в ИТ на стажировке Solar Start Ждем открытия набора",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Гибрид (Москва)",
-      "format": "Гибрид",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday — IT-стажировки",
-      "source_type": "website",
-      "source_url": "https://it.fut.ru/internship/solar/internship-solar?utm_source=fut&utm_medium=catalog",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T07:43:09.676160+00:00"
     },
     {
       "fingerprint": "cfc37be1a85bd67a66a28b56",
@@ -3302,29 +3617,6 @@
       "created_at": "2026-11-30T07:43:09.676080+00:00"
     },
     {
-      "fingerprint": "dd1bf02fd7f7330f0691c856",
-      "title": "Гибкий график Гибрид Результат твоих решений Школа Level — это оплачиваемая стажёрская программа. В ",
-      "summary": "Гибкий график Гибрид Результат твоих решений Школа Level — это оплачиваемая стажёрская программа. В течение полугода стажеры активно участвуют в реальных проектах во всех дирекциях компании Приём заявок до: 31 декабря",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Гибрид (Москва)",
-      "format": "Гибрид",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday — Стажировки Москва",
-      "source_type": "website",
-      "source_url": "https://fut.ru/internship/level/level-school?utm_source=fut&utm_medium=catalog",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T07:43:09.676007+00:00"
-    },
-    {
       "fingerprint": "556eeb39248c78222ef96cd9",
       "title": "Берут выпускников Гибкий график Начни игру по-взрослому Стажировка в ФБК не учебная симуляция —  это",
       "summary": "Берут выпускников Гибкий график Начни игру по-взрослому Стажировка в ФБК не учебная симуляция — это твой первый реальный проект,",
@@ -3346,29 +3638,6 @@
         "Стажировка"
       ],
       "created_at": "2026-11-30T07:43:09.675950+00:00"
-    },
-    {
-      "fingerprint": "a6d7275e11b89a08ed62cc4d",
-      "title": "Берут выпускников Гибкий график Построй свою карьеру в Банке вместе с ВТБ! Оплачиваемая стажировка д",
-      "summary": "Берут выпускников Гибкий график Построй свою карьеру в Банке вместе с ВТБ! Оплачиваемая стажировка для выпускников и студентов старших курсов без опыта работы в Банке ВТБ Приём заявок до: 31 декабря",
-      "kind": "internship",
-      "tracks": [
-        "Финансы"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "FutureToday",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "FutureToday — Стажировки Москва",
-      "source_type": "website",
-      "source_url": "https://fut.ru/internship/vtb/vtb-yunior-reg-set?utm_source=fut&utm_medium=catalog",
-      "relevance_score": 0.65,
-      "tags": [
-        "Финансы",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-30T07:43:09.675599+00:00"
     },
     {
       "fingerprint": "64aea94bfb036bd7c5be9c4f",
@@ -3461,29 +3730,6 @@
         "Стажировка"
       ],
       "created_at": "2026-11-29T22:37:42.654274+00:00"
-    },
-    {
-      "fingerprint": "ebd772a71ca0f284603b073f",
-      "title": "Стажер в команду машинного обучения (AI/ML Intern)",
-      "summary": "Стажер в команду машинного обучения (AI/ML Intern) Просмотрено Полный день Нет опыта Удаленно Работодатель нового поколения",
-      "kind": "internship",
-      "tracks": [
-        "IT и технологии"
-      ],
-      "city": "Онлайн",
-      "format": "Онлайн",
-      "organization": "Changellenge",
-      "deadline": null,
-      "compensation": null,
-      "source_name": "Changellenge — Стажировки в IT",
-      "source_type": "website",
-      "source_url": "https://changellenge.com/vacancy/stazher-v-komandu-mashinnogo-obucheniya-ai-ml-intern-alfa-bank/",
-      "relevance_score": 0.65,
-      "tags": [
-        "IT",
-        "Стажировка"
-      ],
-      "created_at": "2026-11-29T22:37:42.653988+00:00"
     }
   ]
 }
